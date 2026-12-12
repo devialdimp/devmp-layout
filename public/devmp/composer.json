@@ -1,0 +1,25 @@
+{
+  "name": "almasaeed2010/devmp",
+  "description": "DEVMP - Layout control panel",
+  "homepage": "https://github.com/devialdimp",
+  "keywords": [
+    "css",
+    "js",
+    "less",
+    "responsive",
+    "back-end",
+    "template",
+    "theme",
+    "web",
+    "admin"
+  ],
+  "authors": [
+    {
+      "name": "DEVMP"
+    }
+  ],
+  "license": "MIT",
+  "support": {
+    "issues": "https://github.com/devialdimp"
+  }
+}
